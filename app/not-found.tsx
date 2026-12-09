@@ -1,0 +1,1 @@
+import Link from "next/link";export default function NotFound(){return <main className="missing"><p className="eyebrow">404 / OFF THE MAP</p><h1>THIS PATH<br/>DOESN'T EXIST<span className="accent">.</span></h1><Link className="btn btn-primary" href="/">BACK TO THE BEGINNING ↗</Link></main>}

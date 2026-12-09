@@ -1,4 +1,4 @@
-import type { Metadata,Viewport } from "next";import "./globals.css";
+import type { Metadata,Viewport } from "next";import "./globals.css";import "./universe.css";
 const base=process.env.NEXT_PUBLIC_SITE_URL||"https://example.com";
 export const metadata:Metadata={metadataBase:new URL(base),title:{default:"Vansh Goyal — Creative Developer & Software Engineer",template:"%s | Vansh Goyal"},description:"Explore Vansh Goyal's full-stack engineering, creative frontend, cloud applications, and experimental robotics projects.",alternates:{canonical:"/"},openGraph:{type:"website",title:"Vansh Goyal — Ideas made real",description:"Software engineering meets expressive digital experiences.",url:"/",siteName:"Vansh Goyal"},twitter:{card:"summary_large_image"},robots:{index:true,follow:true}};
 export const viewport:Viewport={width:"device-width",initialScale:1,themeColor:"#101014"};
